@@ -103,3 +103,15 @@ workflow.
 Also, confidence is not the same thing as correctness. A 40% prediction
 does not mean "the model knows it is 40% wrong"; it is only the model's
 confidence score.
+
+## 7. Screenshots
+
+### Project Setup
+Select the input video file and the output folder where YOLO-format annotations will be saved.
+
+![Project Setup — Select Video and Save Location](01.png)
+
+### Video Frame Annotator
+Main annotation workspace with playback controls, bounding boxes (`CAR`, `PERSON`, `SIGN`), class management, and navigation/editing hotkeys.
+
+![Video Frame Annotator (CVAT-Style)](02.png)
