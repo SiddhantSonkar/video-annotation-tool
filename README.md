@@ -109,9 +109,9 @@ confidence score.
 ### Project Setup
 Select the input video file and the output folder where YOLO-format annotations will be saved.
 
-![Project Setup — Select Video and Save Location](01.png)
+![Project Setup — Select Video and Save Location](images/01.png)
 
 ### Video Frame Annotator
 Main annotation workspace with playback controls, bounding boxes (`CAR`, `PERSON`, `SIGN`), class management, and navigation/editing hotkeys.
 
-![Video Frame Annotator (CVAT-Style)](02.png)
+![Video Frame Annotator (CVAT-Style)](images/02.png)
